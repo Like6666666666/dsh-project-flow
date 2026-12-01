@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-project-flow
+      name: dsh-project-flow
+      config:
+        baseUrl: https://api.deepseek.com
+        model: deepseek-chat
+        apiKey: ''
+        timeoutMs: 60000

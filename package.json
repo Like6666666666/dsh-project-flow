@@ -1,0 +1,25 @@
+{
+  "name": "dsh-project-flow",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "project-flow",
+    "mindmap"
+  ],
+  "license": "MIT",
+  "author": "Li Yuchen",
+  "description": "DSH 插件：把项目拆成开发流程思维导图（项目 → 阶段 → 工序），输出 nodes / mermaid。",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
