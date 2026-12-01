@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Li Yuchen DSH plugins",
+    "zh": "李禹辰的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DSH (DeepSeek Harness).",
+    "zh": "给 DSH（DeepSeek Harness）用的插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-project-flow",
+      "title": {
+        "en": "Project Flow Mindmap",
+        "zh": "项目开发流程导图"
+      },
+      "description": {
+        "en": "Turn any project into a project -> phase -> step flow mindmap, plus Mermaid output.",
+        "zh": "把任意项目拆成「项目 → 阶段 → 工序」的开发流程思维导图，并输出 Mermaid。"
+      },
+      "author": "Li Yuchen",
+      "homepage": "https://github.com/Like6666666666/dsh-project-flow#readme",
+      "repository": {
+        "url": "https://github.com/Like6666666666/dsh-project-flow"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796139204,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Like6666666666/dsh-project-flow",
+            "commit": "464b4547c0dd6ab0cbe73c88c4e1912732a526a0"
+          }
+        }
+      ]
+    }
+  ]
+}
