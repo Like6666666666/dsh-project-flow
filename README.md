@@ -24,6 +24,22 @@ npx @deepseek-ai/dsh plugin --profile web add github:Like6666666666/dsh-project-
 npx @deepseek-ai/dsh plugin --profile web add /绝对路径/dsh-project-flow
 ```
 
+## 在 DSH 里边用边改（推荐）
+
+这个包本身就是「源码即产物」：没有编译步骤，`index.js` 就是最终代码。所以想让它在 DSH 里可编辑、改完立刻能用，按下面走：
+
+1. 把整个目录放到本机固定位置，例如 `~/dsh-plugins/dsh-project-flow`。
+2. 插件页 → 添加插件 → 填本机绝对路径（走 `link:` 软链，不复制）：
+   ```sh
+   dsh plugin --profile desktop add ~/dsh-plugins/dsh-project-flow
+   ```
+3. 之后直接编辑 `~/dsh-plugins/dsh-project-flow/index.js`，保存即可 —— 插件目录是软链，profile 里拿到的就是你这份文件。
+4. 改了 `index.js` 后在插件页点重载，或重启 DSH；改的是 `cordis.patch.yml` 则通常无需重启（该层被监视热重载）。
+
+工具定义在 `index.js` 里 `ctx.tools.register({...})` 那一段：`name` 改了就换工具名，`parameters` 加一个键就多一个入参，`execute` 里就是全部逻辑，`prompt()` 里改提示词即可调整拆解粒度。想加第二个工具，复制整段 `ctx.tools.register(...)` 再起个名字就行。
+
+也可以在 DSH 会话里直接让 Agent 改这份文件（文件就在你的工作目录下），例如「把 dsh-plugins/dsh-project-flow/index.js 的节点上限从 24 改成 40，然后重载插件」。
+
 安装完核对并启动：
 
 ```sh
