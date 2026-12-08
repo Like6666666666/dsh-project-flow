@@ -4,6 +4,7 @@
   "type": "module",
   "main": "index.js",
   "files": [
+    "update.js",
     "index.js",
     "cordis.patch.yml",
     "README.md"

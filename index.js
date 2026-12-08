@@ -1,3 +1,4 @@
+import { startUpdateCheck } from './update.js'
 export const name = 'dsh-project-flow'
 
 /**
@@ -6,6 +7,7 @@ export const name = 'dsh-project-flow'
  * 无第三方依赖，不 import dsh 内部包，纯 JS，Node 18+。
  */
 export function apply(ctx, config = {}) {
+  startUpdateCheck()
   const cfg = {
     baseUrl: 'https://api.deepseek.com',
     model: 'deepseek-chat',
